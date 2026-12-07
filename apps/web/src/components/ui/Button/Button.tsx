@@ -4,7 +4,7 @@ import styles from "./ButtonStyle.module.scss";
 interface ButtonProps {
   text: string;
   size: "small" | "large";
-  handleClick?: () => void;
+  handleClick: () => void;
 }
 
 export const Button = ({ size, text, handleClick, ...props }: ButtonProps) => {
