@@ -1,0 +1,14 @@
+.button{
+    padding: 9px 18px;
+    font-size: 13px;
+    color: var(--white);
+    cursor: pointer;
+    background-color: var(--primary);
+    border: none;
+    border-radius: 6px;
+
+    &__large{
+        width: 100%;
+    }
+}
+

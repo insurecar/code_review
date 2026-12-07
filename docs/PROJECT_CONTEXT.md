@@ -41,6 +41,9 @@
 - Zod — валідація API, конфігурації та структурованих відповідей AI.
 - Vitest і Playwright — додаватимемо відповідно до функціональних задач.
 - ESLint — перевірка коду.
+- Stylelint 17 перевіряє порядок CSS-властивостей у `apps/web/src/**/*.scss` за правилами Recess Order.
+  `yarn styles:check` перевіряє файли, а `yarn styles:fix` виправляє порядок.
+  Обидві команди доступні з кореня репозиторію та з `apps/web`.
 
 Потік: frontend → Express API → черга → worker → AI API → PostgreSQL.
 Frontend отримує статус і результати через Express API.

@@ -1,4 +1,5 @@
 import styles from "./page.module.scss";
+import { Button } from "./components/UI";
 
 export default function Home() {
   return (
@@ -7,6 +8,7 @@ export default function Home() {
       <p className={styles.description}>
         AI code review for your GitHub pull requests.
       </p>
+      <Button size="large" text="Small button" />
     </main>
   );
 }
