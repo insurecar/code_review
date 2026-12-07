@@ -12,6 +12,8 @@
         "dev:api": "yarn workspace api dev",
         "build": "yarn workspaces run build",
         "lint": "yarn workspaces run lint",
+        "styles:check": "yarn workspace web styles:check",
+        "styles:fix": "yarn workspace web styles:fix",
         "typecheck": "yarn workspaces run typecheck",
         "start:web": "yarn workspace web start",
         "start:api": "yarn workspace api start"
