@@ -7,7 +7,7 @@ interface ButtonProps {
   handleClick: () => void;
 }
 
-export const Button = ({ size, text, handleClick, ...props }: ButtonProps) => {
+export const Button = ({ size, text, handleClick }: ButtonProps) => {
   const classes = cn(styles.button, {
     [styles.button__large]: size === "large",
   });

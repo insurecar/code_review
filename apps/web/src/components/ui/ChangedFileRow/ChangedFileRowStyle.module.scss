@@ -1,0 +1,72 @@
+.row {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  align-content: start;
+  width: 100%;
+  min-height: 84px;
+  padding: 9px 10px 9px 12px;
+  color: var(--color-text-secondary);
+  text-align: left;
+  cursor: pointer;
+  background-color: transparent;
+  border: 0;
+  border-radius: 6px;
+}
+
+.row:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.active {
+  color: var(--color-text-secondary-on-selected);
+  background-color: var(--color-surface-selected);
+}
+
+.directory {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 11px;
+  line-height: 17px;
+}
+
+.icon {
+  flex: none;
+  width: 13px;
+  height: 13px;
+  background-color: var(--color-icon-muted);
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.directoryName,
+.fileName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileName {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  color: var(--color-text-primary);
+}
+
+.active .icon {
+  background-color: var(--primary);
+}
+
+.active .fileName {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.changes {
+  font-family: var(--font-mono), monospace;
+  font-size: 10px;
+  line-height: 15px;
+}
