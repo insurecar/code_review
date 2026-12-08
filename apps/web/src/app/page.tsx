@@ -1,5 +1,6 @@
 import styles from "./page.module.scss";
 import { NavigationItem } from "@/components/ui";
+import { ChangedFileRowDemo } from "./ChangedFileRowDemo";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
         <NavigationItem type="repo" active />
         <NavigationItem type="review" active={false} />
       </div>
+      <ChangedFileRowDemo />
     </main>
   );
 }
